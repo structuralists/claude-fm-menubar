@@ -220,7 +220,7 @@ struct GeneralTab: View {
 
 /// What the app is, which version this is, and where it comes from.
 struct AboutTab: View {
-    private static let repository = URL(string: "https://github.com/lubelski/claude-fm-menubar")!
+    private static let repository = URL(string: "https://github.com/structuralists/claude-fm-menubar")!
 
     var body: some View {
         VStack(spacing: 14) {

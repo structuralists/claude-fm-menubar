@@ -69,7 +69,7 @@ else
   [[ "$VERSION" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]] || usage
 fi
 
-REPO="${CLAUDEFM_RELEASE_REPO:-lubelski/claude-fm-menubar}"
+REPO="${CLAUDEFM_RELEASE_REPO:-structuralists/claude-fm-menubar}"
 NOTARY_PROFILE="${NOTARY_PROFILE:-AIMeter}"
 TAG="v$VERSION"
 SPARKLE_BIN=.build/artifacts/sparkle/Sparkle/bin
